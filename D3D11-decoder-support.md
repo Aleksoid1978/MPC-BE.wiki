@@ -1,0 +1,1 @@
+The MPC-BE's built-in video decoder supports decoding using the Direc3D11 interface. It requires a Direc3D11 compatible video renderer: [MPC Video Renderer](https://github.com/Aleksoid1978/VideoRenderer/releases) or [madVR](http://madvr.com/).
