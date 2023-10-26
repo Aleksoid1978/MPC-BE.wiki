@@ -7,3 +7,5 @@ Welcome to the MPC-BE wiki!
 [D3D11 decoder support](D3D11-decoder-support)
 
 [Touch screen control](Touch-screen-control)
+
+[Default track preference](Default-track-preference)
