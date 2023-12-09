@@ -1,4 +1,4 @@
-### The algorithm works with track names, which are displayed by clicking the AUD and SUB buttons.
+# The algorithm works with track names, which are displayed by clicking the AUD and SUB buttons.
 
 Separators - **space**.
 
@@ -15,7 +15,7 @@ Negation - **! (exclamation mark)**.
 You can also indicate entire phrases by putting them in **"" (quotes).**
 
 
-### Examples:
+## Examples:
 **rus eng ger** - a track with **rus** or **eng** or **ger** in its name will be selected.
 
 **rus+vlad** - will be selected if there are both **rus** and **vlad**.
