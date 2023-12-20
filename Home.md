@@ -9,3 +9,5 @@ Welcome to the MPC-BE wiki!
 [Touch screen control](Touch-screen-control)
 
 [Default track preference](Default-track-preference)
+
+[Automatic loading of external tracks](Automatic-loading-of-external-tracks)
