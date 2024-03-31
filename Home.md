@@ -11,3 +11,5 @@ Welcome to the MPC-BE wiki!
 [Default track preference](Default-track-preference)
 
 [Automatic loading of external tracks](Automatic-loading-of-external-tracks)
+
+[Changing toolbar buttons](Changing-toolbar-buttons)
