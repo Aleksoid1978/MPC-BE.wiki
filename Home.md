@@ -13,3 +13,5 @@ Welcome to the MPC-BE wiki!
 [Automatic loading of external tracks](Automatic-loading-of-external-tracks)
 
 [Changing toolbar buttons](Changing-toolbar-buttons)
+
+[Standalone filters](Standalone-filters)
