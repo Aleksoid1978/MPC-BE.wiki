@@ -15,3 +15,5 @@ Welcome to the MPC-BE wiki!
 [Changing toolbar buttons](Changing-toolbar-buttons)
 
 [Standalone filters](Standalone-filters)
+
+[About YouTube support](About-YouTube-support)
