@@ -17,3 +17,5 @@ Welcome to the MPC-BE wiki!
 [Standalone filters](Standalone-filters)
 
 [About YouTube support](About-YouTube-support)
+
+[Known issues](Known-issues)
