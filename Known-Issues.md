@@ -1,0 +1,1 @@
+1. MPC Audio Renderer may not work correctly with "Dual output".
