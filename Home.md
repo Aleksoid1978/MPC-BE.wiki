@@ -18,4 +18,4 @@ Welcome to the MPC-BE wiki!
 
 [About YouTube support](About-YouTube-support)
 
-[Known issues](Known-issues)
+[Known Issues](Known-Issues)
