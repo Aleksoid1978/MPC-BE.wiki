@@ -1,0 +1,15 @@
+1. Before writing a bug report, be sure to test on the latest available version of MPC-BE (see [nightly builds](https://github.com/Aleksoid1978/MPC-BE/wiki/Nightly-builds)). Your problem may have already been fixed.
+
+2. If the problem still occurs, try resetting all player settings (View > Options > Miscellaneous > Settings management > Reset). This often helps.
+
+3. When writing a bug report, please provide the following information:
+- MPC-BE version (see Help > About menu).
+- Your Windows version (see Control Panel).
+
+4. If you know that the problem was not present in the old version of MPC-BE, then write the version of the old player.
+
+5. Always attach links to the files you are having problems with. The developers do not have your "any files". You can also check on publicly available files from the Internet ([for example](https://kodi.wiki/view/Samples)) and link to a specific file.
+
+6. If you have a problem with video, please write what video renderer you are using. If the problem is specific to MPC Video Renderer, please write about the problem [in the corresponding repository](https://github.com/Aleksoid1978/VideoRenderer). External video renderer madVR is not supported here.
+
+...
