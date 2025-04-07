@@ -1,4 +1,4 @@
-1. Before writing a bug report, be sure to test on the latest available version of MPC-BE (see [nightly builds](https://github.com/Aleksoid1978/MPC-BE/wiki/Nightly-builds)). Your problem may have already been fixed.
+1. Before writing a bug report ([Issues](https://github.com/Aleksoid1978/MPC-BE/issues)), be sure to test on the latest available version of MPC-BE (see [nightly builds](Nightly-builds)). Your problem may have already been fixed.
 
 2. If the problem still occurs, try resetting all player settings (View > Options > Miscellaneous > Settings management > Reset). This often helps.
 
