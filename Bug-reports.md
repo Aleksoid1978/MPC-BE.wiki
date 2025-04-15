@@ -10,6 +10,8 @@
 
 5. Always attach links to the files you are having problems with. The developers do not have your "any files". You can also check on publicly available files from the Internet ([for example](https://kodi.wiki/view/Samples)) and link to a specific file.
 
-6. If you have a problem with video, please write what video renderer you are using. If the problem is specific to MPC Video Renderer, please write about the problem [in the corresponding repository](https://github.com/Aleksoid1978/VideoRenderer). External video renderer madVR is not supported here.
+6. If the problem occurs during playback, please show the list of active filters (Play > Filters > Copy filter list to clipboard...).
+
+7. If you have a problem with video, please write what video renderer you are using. If the problem is specific to MPC Video Renderer, please write about the problem [in the corresponding repository](https://github.com/Aleksoid1978/VideoRenderer). External video renderer madVR is not supported here.
 
 ...
