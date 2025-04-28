@@ -14,4 +14,6 @@
 
 7. If you have a problem with video, please write what video renderer you are using. If the problem is specific to MPC Video Renderer, please write about the problem [in the corresponding repository](https://github.com/Aleksoid1978/VideoRenderer). External video renderer madVR is not supported here.
 
+8. If your sound does not match the video or the video plays jerkily, then check the CPU and GPU load. The problem may be insufficient performance of your computer for such a video file.
+
 ...
