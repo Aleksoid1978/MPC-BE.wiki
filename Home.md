@@ -22,4 +22,4 @@ Welcome to the MPC-BE wiki!
 
 [Bug reports](Bug-reports)
 
-[Reset-shader-list](Reset shader list)
+[Reset shader list](Reset-shader-list)
