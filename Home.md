@@ -16,6 +16,8 @@ Welcome to the MPC-BE wiki!
 
 [Standalone filters](Standalone-filters)
 
+[Reset-shader-list](Reset shader list)
+
 [About YouTube support](About-YouTube-support)
 
 [Known Issues](Known-Issues)
