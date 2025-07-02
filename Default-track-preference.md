@@ -26,6 +26,7 @@ You can also indicate entire phrases by putting them in **"" (quotes).**
 
 If nothing is found and there is no mention of default/forced in the list, then default or forced will be selected.
 
+
 Starting with version **1.6.6.102**, the ability to not display subtitles has been added - to do this, you need to add **[off]** to "Track Priority -> Subtitles".
 In this case, if no matches are found among the subtitles, then no subtitles will be displayed after opening.
 From version **1.6.7.98** - **[off]** will not be used if the "Always use external subtitles as primary" option is used and these same external subtitles are present.
