@@ -17,3 +17,5 @@
 8. If your sound does not match the video or the video plays jerkily, then check the CPU and GPU load. The problem may be insufficient performance of your computer for such a video file.
 
 ...
+
+N. If the bug cannot be reproduced, the bug report will be closed.
