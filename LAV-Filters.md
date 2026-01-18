@@ -1,0 +1,1 @@
+In most cases, MPC-BE doesn't require additional DirectShow filters. However, you can install LAV Filters on your system. No additional configuration is required in the player. If MPC-BE can't open a file with the built-in filters, it will try external filters (LAV Filters) installed on your system.
