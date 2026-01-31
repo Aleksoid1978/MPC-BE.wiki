@@ -2,6 +2,12 @@ Welcome to the MPC-BE wiki!
 
 [Nightly builds](Nightly-builds)
 
+[Bug reports](Bug-reports)
+
+[Known Issues](Known-Issues)
+
+[About YouTube support](About-YouTube-support)
+
 [Change the playback speed without changing the pitch of the sound](Change-the-playback-speed-without-changing-the-pitch-of-the-sound)
 
 [D3D11 decoder support](D3D11-decoder-support)
@@ -15,12 +21,6 @@ Welcome to the MPC-BE wiki!
 [Changing toolbar buttons](Changing-toolbar-buttons)
 
 [Standalone filters](Standalone-filters)
-
-[About YouTube support](About-YouTube-support)
-
-[Known Issues](Known-Issues)
-
-[Bug reports](Bug-reports)
 
 [Reset shader list](Reset-shader-list)
 
