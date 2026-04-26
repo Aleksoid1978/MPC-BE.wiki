@@ -4,4 +4,7 @@
 
 3. LAV Video Decoder cannot output DVD-Video subtitles if you use MPC Video Renderer.
 
-4. The 32-bit version of MPC-BE may have problems with 8K video.
+4. The menu on some DVD-Video discs displays incorrectly.
+Solution: Install LAV Filters on your system. Disable the built-in DVD video decoder (View > Options > Internal Filters > Video Decoders > DVD-Video = off.
+
+5. The 32-bit version of MPC-BE may have problems with 8K video.
