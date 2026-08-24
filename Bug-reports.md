@@ -10,7 +10,7 @@
 
 5. Always attach links to the files you are having problems with. The developers do not have your "any files". You can also check on publicly available files from the Internet ([for example](https://kodi.wiki/view/Samples)) and link to a specific file.
 
-6. If you are having trouble playing online streams or video hosting sites, please be sure to provide the public URL you are having trouble with.
+6. If you are having trouble playing online streams, please be sure to provide the public URL you are having trouble with.
 
 7. If the problem occurs during playback, please show the list of active filters (Play > Filters > Copy filter list to clipboard...).
 
